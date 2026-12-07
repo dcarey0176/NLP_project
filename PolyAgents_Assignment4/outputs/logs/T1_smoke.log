@@ -1,0 +1,14 @@
+== chal-30 gold=2.0 pred=None status=fail calls=9 cost=14664 secs=77
+   quantities: [('candy_bar_cost', 4.0), ('dan_money', 3.0)]
+   attempt 0 validator_mismatch kept=[] | answer = 0 | Mismatch: the program uses numbers that are not kept quantities: 0
+   attempt 1 validator_mismatch kept=[] | answer = 0 | Mismatch: the program uses numbers that are not kept quantities: 0
+   attempt 2 validator_mismatch kept=[] | answer = 0 | Mismatch: the program uses numbers that are not kept quantities: 0
+   attempt 3 validator_mismatch kept=[] | answer = 0 | Mismatch: the program uses numbers that are not kept quantities: 0
+== chal-65 gold=139.0 pred=139.0 status=ok calls=5 cost=8624 secs=25
+   quantities: [('cakes', 149.0), ('pastries', 91.0), ('cakes_sold', 10.0), ('pastries_sold', 90.0)]
+   attempt 0 validator_mismatch kept=[] | answer = 0 | Mismatch: the program uses numbers that are not kept quantities: 0
+   attempt 1 ok kept=['cakes', 'cakes_sold'] | cakes = 149 ; cakes_sold = 10 ; answer = cakes - cakes_sold | 
+== chal-21 gold=186.0 pred=186.0 status=ok calls=5 cost=8779 secs=30
+   quantities: [('cakes_made', 121.0), ('cakes_sold', 105.0), ('cakes_bought', 170.0)]
+   attempt 0 validator_mismatch kept=[] | answer = 0 | Mismatch: the program uses numbers that are not kept quantities: 0
+   attempt 1 ok kept=['cakes_made', 'cakes_sold', 'cakes_bought'] | cakes_made = 121 ; cakes_sold = 105 ; cakes_bought = 170 ; answer = cakes_made - cakes_sold + cakes_bought | 

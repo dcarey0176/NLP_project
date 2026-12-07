@@ -1,0 +1,29 @@
+{
+  "version": "final_v1",
+  "seed": 42,
+  "temperature": 0,
+  "num_ctx": 2048,
+  "call_timeout_s": 900,
+  "call_retries": 1,
+  "exec_timeout_s": 5,
+  "split_file": "data/splits/split_v1.json",
+  "prepared_file": "data/processed/svamp_prepared.jsonl",
+  "raw_file": "data/raw/SVAMP.json",
+  "fewshot_ids": ["chal-199", "chal-167"],
+  "test_order_seed": 42,
+  "test_chunk_size": 150,
+  "test_unlocked": false,
+  "conditions": {
+    "B0": {"model": "qwen2.5:14b", "params_b": 14.7, "prompt": "prompts/b0_cot_k2.txt", "num_predict": 512},
+    "B1": {"model": "qwen2.5:14b", "params_b": 14.7, "prompt": "prompts/b1_pal_k2.txt", "num_predict": 256},
+    "T1": {
+      "r_max": 3,
+      "json_retries": 1,
+      "agents": {
+        "extract": {"model": "gemma2:2b", "params_b": 2.6, "prompt": "prompts/t1_extract_k2.txt", "num_predict": 256},
+        "filter": {"model": "llama3.2:3b", "params_b": 3.2, "prompt": "prompts/t1_filter_k2.txt", "num_predict": 256},
+        "logic": {"model": "qwen2.5-coder:3b", "params_b": 3.1, "prompt": "prompts/t1_logic_k2.txt", "num_predict": 256}
+      }
+    }
+  }
+}

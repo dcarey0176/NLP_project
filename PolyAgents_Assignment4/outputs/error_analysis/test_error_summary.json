@@ -1,0 +1,118 @@
+{
+ "B0": {
+  "errors": 57,
+  "by_label": {
+   "reasoning_or_reference": 35,
+   "arithmetic_slip": 22
+  },
+  "by_label_distractor": {
+   "reasoning_or_reference": 16,
+   "arithmetic_slip": 12
+  }
+ },
+ "B1": {
+  "errors": 48,
+  "by_label": {
+   "used_extra_number": 24,
+   "wrong_operation": 19,
+   "exec_error": 3,
+   "missing_or_changed_number": 2
+  },
+  "by_label_distractor": {
+   "used_extra_number": 24,
+   "wrong_operation": 2,
+   "missing_or_changed_number": 2,
+   "exec_error": 1
+  }
+ },
+ "T1": {
+  "errors": 257,
+  "by_label": {
+   "filter_dropped_needed": 104,
+   "filter_kept_extra": 65,
+   "logic_wrong_program": 56,
+   "logic_no_answer_variable": 22,
+   "logic_validator_reject": 6,
+   "logic_exec_error": 2,
+   "format_extract_json": 1,
+   "extraction_missing_number": 1
+  },
+  "by_label_distractor": {
+   "filter_kept_extra": 65,
+   "filter_dropped_needed": 43,
+   "logic_no_answer_variable": 5,
+   "logic_validator_reject": 3,
+   "logic_wrong_program": 2,
+   "extraction_missing_number": 1
+  }
+ },
+ "validator_counterfactual": {
+  "rejected_programs": 118,
+  "would_be_correct": 82,
+  "problems_lost": [
+   "chal-682",
+   "chal-829",
+   "chal-162",
+   "chal-970",
+   "chal-626",
+   "chal-59",
+   "chal-759",
+   "chal-624",
+   "chal-40",
+   "chal-900",
+   "chal-278",
+   "chal-951",
+   "chal-740",
+   "chal-890",
+   "chal-638",
+   "chal-332",
+   "chal-472",
+   "chal-44",
+   "chal-887",
+   "chal-109",
+   "chal-9",
+   "chal-256",
+   "chal-78",
+   "chal-853",
+   "chal-901",
+   "chal-483",
+   "chal-307",
+   "chal-979",
+   "chal-260",
+   "chal-103",
+   "chal-690",
+   "chal-35",
+   "chal-677"
+  ],
+  "n_problems_lost": 33
+ },
+ "T1_vs_B1_disagreements": {
+  "B1": 223,
+  "T1": 14
+ },
+ "wrong_in_all_three": [
+  "chal-351",
+  "chal-897",
+  "chal-663",
+  "chal-28",
+  "chal-615",
+  "chal-356",
+  "chal-680",
+  "chal-963",
+  "chal-730",
+  "chal-333",
+  "chal-161",
+  "chal-591",
+  "chal-998",
+  "chal-290",
+  "chal-907",
+  "chal-647",
+  "chal-459",
+  "chal-716",
+  "chal-1000",
+  "chal-718",
+  "chal-286",
+  "chal-50",
+  "chal-676"
+ ]
+}

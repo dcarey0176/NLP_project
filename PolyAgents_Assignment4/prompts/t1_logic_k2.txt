@@ -1,0 +1,29 @@
+Write a short Python program that answers the question using only the given quantities.
+Start by copying the quantity assignments exactly as given, then compute the result and store it in a variable named answer.
+Rules: do not write any other numbers, no imports, no input(), no print(). Reply with only the code in one ```python block.
+
+Question: How many people can ride the Ferris wheel on small seats?
+Quantities:
+small_seats = 2  # seats: small seats on the Ferris wheel
+people_per_small_seat = 14  # people: people one small seat can hold
+```python
+small_seats = 2
+people_per_small_seat = 14
+answer = small_seats * people_per_small_seat
+```
+
+Question: How many friends can she invite?
+Quantities:
+invitations_per_pack = 14  # invitations: invitations in one package
+packs_bought = 6  # packs: packages Carol bought
+extra_invitations = 11  # invitations: extra invitations bought later
+```python
+invitations_per_pack = 14
+packs_bought = 6
+extra_invitations = 11
+answer = invitations_per_pack * packs_bought + extra_invitations
+```
+
+Question: {question}
+Quantities:
+{quantities}

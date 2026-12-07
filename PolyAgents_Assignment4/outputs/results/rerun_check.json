@@ -1,0 +1,80 @@
+{
+ "ids": [
+  "chal-111",
+  "chal-127",
+  "chal-191",
+  "chal-193",
+  "chal-235",
+  "chal-294",
+  "chal-329",
+  "chal-36",
+  "chal-469",
+  "chal-542",
+  "chal-561",
+  "chal-581",
+  "chal-584",
+  "chal-641",
+  "chal-669",
+  "chal-685",
+  "chal-717",
+  "chal-76",
+  "chal-795",
+  "chal-96"
+ ],
+ "B0": {
+  "same_pred": 20,
+  "same_output_text": 16,
+  "n": 20,
+  "diffs": [
+   {
+    "id": "chal-111",
+    "old_pred": 2.0,
+    "new_pred": 2.0,
+    "same_output_text": false
+   },
+   {
+    "id": "chal-191",
+    "old_pred": 76.0,
+    "new_pred": 76.0,
+    "same_output_text": false
+   },
+   {
+    "id": "chal-36",
+    "old_pred": 1.0,
+    "new_pred": 1.0,
+    "same_output_text": false
+   },
+   {
+    "id": "chal-96",
+    "old_pred": 1.0,
+    "new_pred": 1.0,
+    "same_output_text": false
+   }
+  ]
+ },
+ "B1": {
+  "same_pred": 20,
+  "same_output_text": 20,
+  "n": 20,
+  "diffs": []
+ },
+ "T1": {
+  "same_pred": 20,
+  "same_output_text": 18,
+  "n": 20,
+  "diffs": [
+   {
+    "id": "chal-584",
+    "old_pred": 4.0,
+    "new_pred": 4.0,
+    "same_output_text": false
+   },
+   {
+    "id": "chal-641",
+    "old_pred": 0.0,
+    "new_pred": 0.0,
+    "same_output_text": false
+   }
+  ]
+ }
+}

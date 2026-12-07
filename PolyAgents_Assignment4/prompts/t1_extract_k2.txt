@@ -1,0 +1,11 @@
+Extract every number that appears in the word problem as a quantity. Do not solve the problem and do not decide which numbers matter.
+Return JSON of the form {"quantities": [{"name": "<short_snake_case_name>", "value": <number>, "unit": "<unit>", "entity": "<what the number describes>"}]}.
+Include every number in the text, in order of appearance, and give each quantity a different name.
+
+Problem: The Ferris wheel in paradise park has 2 small seats and 23 large seats. Each small seat can hold 14 people and large seat can hold 54 people. How many people can ride the Ferris wheel on small seats?
+{"quantities": [{"name": "small_seats", "value": 2, "unit": "seats", "entity": "small seats on the Ferris wheel"}, {"name": "large_seats", "value": 23, "unit": "seats", "entity": "large seats on the Ferris wheel"}, {"name": "people_per_small_seat", "value": 14, "unit": "people", "entity": "people one small seat can hold"}, {"name": "people_per_large_seat", "value": 54, "unit": "people", "entity": "people one large seat can hold"}]}
+
+Problem: Carol was sending out birthday invitations to her friends. Each package of invitations she bought had 14 invitations in it and she bought 6 packs. Then she bought 11 extra invitations. How many friends can she invite?
+{"quantities": [{"name": "invitations_per_pack", "value": 14, "unit": "invitations", "entity": "invitations in one package"}, {"name": "packs_bought", "value": 6, "unit": "packs", "entity": "packages Carol bought"}, {"name": "extra_invitations", "value": 11, "unit": "invitations", "entity": "extra invitations bought later"}]}
+
+Problem: {problem}

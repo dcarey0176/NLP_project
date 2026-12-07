@@ -1,0 +1,238 @@
+{
+ "split": "test",
+ "conditions": [
+  "B0",
+  "B1",
+  "T1"
+ ],
+ "n_common": 897,
+ "summary": {
+  "B0": {
+   "n": 897,
+   "n_groups": 93,
+   "correct": 840,
+   "acc": 0.9365,
+   "acc_ci95": [
+    0.9146,
+    0.9544
+   ],
+   "acc_distractor": {
+    "acc": 0.9309,
+    "n": 405
+   },
+   "acc_no_distractor": {
+    "acc": 0.9411,
+    "n": 492
+   },
+   "acc_one_op": {
+    "acc": 0.9474,
+    "n": 684
+   },
+   "acc_two_ops": {
+    "acc": 0.9009,
+    "n": 212
+   },
+   "n_call_failed": 0,
+   "n_parse_or_exec_failed": 0,
+   "n_truncated_calls": 4,
+   "calls_per_problem": 1,
+   "tokens_in_per_problem": 338.1,
+   "tokens_out_per_problem": 67.7,
+   "cost_per_problem": 5964.9,
+   "latency_median_s": 23.34,
+   "latency_mean_s": 28.87,
+   "latency_p90_s": 50.0,
+   "model_load_s_total": 188.7
+  },
+  "B1": {
+   "n": 897,
+   "n_groups": 93,
+   "correct": 849,
+   "acc": 0.9465,
+   "acc_ci95": [
+    0.9276,
+    0.9641
+   ],
+   "acc_distractor": {
+    "acc": 0.9284,
+    "n": 405
+   },
+   "acc_no_distractor": {
+    "acc": 0.9614,
+    "n": 492
+   },
+   "acc_one_op": {
+    "acc": 0.9503,
+    "n": 684
+   },
+   "acc_two_ops": {
+    "acc": 0.934,
+    "n": 212
+   },
+   "n_call_failed": 0,
+   "n_parse_or_exec_failed": 3,
+   "n_truncated_calls": 1,
+   "calls_per_problem": 1,
+   "tokens_in_per_problem": 342.1,
+   "tokens_out_per_problem": 43.3,
+   "cost_per_problem": 5665.7,
+   "latency_median_s": 19.34,
+   "latency_mean_s": 20.99,
+   "latency_p90_s": 31.91,
+   "model_load_s_total": 19.0
+  },
+  "T1": {
+   "n": 897,
+   "n_groups": 93,
+   "correct": 640,
+   "acc": 0.7135,
+   "acc_ci95": [
+    0.6634,
+    0.7613
+   ],
+   "acc_distractor": {
+    "acc": 0.7062,
+    "n": 405
+   },
+   "acc_no_distractor": {
+    "acc": 0.7195,
+    "n": 492
+   },
+   "acc_one_op": {
+    "acc": 0.769,
+    "n": 684
+   },
+   "acc_two_ops": {
+    "acc": 0.5377,
+    "n": 212
+   },
+   "n_call_failed": 0,
+   "n_parse_or_exec_failed": 90,
+   "n_truncated_calls": 9,
+   "calls_per_problem": 3.283,
+   "tokens_in_per_problem": 1897.7,
+   "tokens_out_per_problem": 224.9,
+   "cost_per_problem": 6357.0,
+   "latency_median_s": 31.52,
+   "latency_mean_s": 32.57,
+   "latency_p90_s": 45.47,
+   "model_load_s_total": 162.2
+  }
+ },
+ "paired": {
+  "T1-B0": {
+   "diff": -0.223,
+   "diff_ci95": [
+    -0.271,
+    -0.1737
+   ],
+   "second_only_correct": 20,
+   "first_only_correct": 220,
+   "mcnemar_p": 0.0
+  },
+  "T1-B0_distractor": {
+   "diff": -0.2247,
+   "diff_ci95": [
+    -0.2932,
+    -0.1582
+   ],
+   "second_only_correct": 10,
+   "first_only_correct": 101,
+   "mcnemar_p": 0.0
+  },
+  "T1-B0_no_distractor": {
+   "diff": -0.2215,
+   "diff_ci95": [
+    -0.2761,
+    -0.164
+   ],
+   "second_only_correct": 10,
+   "first_only_correct": 119,
+   "mcnemar_p": 0.0
+  },
+  "T1-B1": {
+   "diff": -0.233,
+   "diff_ci95": [
+    -0.2836,
+    -0.1831
+   ],
+   "second_only_correct": 14,
+   "first_only_correct": 223,
+   "mcnemar_p": 0.0
+  },
+  "T1-B1_distractor": {
+   "diff": -0.2222,
+   "diff_ci95": [
+    -0.2977,
+    -0.1455
+   ],
+   "second_only_correct": 11,
+   "first_only_correct": 101,
+   "mcnemar_p": 0.0
+  },
+  "T1-B1_no_distractor": {
+   "diff": -0.2419,
+   "diff_ci95": [
+    -0.2947,
+    -0.1899
+   ],
+   "second_only_correct": 3,
+   "first_only_correct": 122,
+   "mcnemar_p": 0.0
+  },
+  "B1-B0": {
+   "diff": 0.01,
+   "diff_ci95": [
+    -0.008,
+    0.029
+   ],
+   "second_only_correct": 32,
+   "first_only_correct": 23,
+   "mcnemar_p": 0.2806
+  },
+  "B1-B0_distractor": {
+   "diff": -0.0025,
+   "diff_ci95": [
+    -0.0289,
+    0.0234
+   ],
+   "second_only_correct": 16,
+   "first_only_correct": 17,
+   "mcnemar_p": 1.0
+  },
+  "B1-B0_no_distractor": {
+   "diff": 0.0203,
+   "diff_ci95": [
+    -0.0019,
+    0.0437
+   ],
+   "second_only_correct": 16,
+   "first_only_correct": 6,
+   "mcnemar_p": 0.0525
+  }
+ },
+ "t1_breakdown": {
+  "attempts_used_0": 1,
+  "attempts_used_1": 769,
+  "attempts_used_2": 127,
+  "outcome_exec_error": 94,
+  "outcome_filter_malformed_json": 4,
+  "outcome_ok": 807,
+  "outcome_validator_mismatch": 118,
+  "status_extract_malformed_json": 1,
+  "status_fail": 89,
+  "status_ok": 807,
+  "distractor_retention": {
+   "items": 405,
+   "kept_an_unused_number": 184,
+   "rate": 0.4543
+  }
+ },
+ "b1_distractor_retention": {
+  "items": 405,
+  "used_an_unused_number": 167,
+  "rate": 0.4123
+ },
+ "cost_ratio_T1_over_B1": 1.122,
+ "cost_ratio_T1_over_B0": 1.066
+}

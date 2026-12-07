@@ -1,0 +1,16 @@
+You are solving an arithmetic word problem. Some numbers in the problem may be irrelevant to the question.
+Think step by step: list the quantities you need, write the calculation, and compute it.
+Finish with exactly one final line in the form:
+Answer: <number>
+
+Problem: The Ferris wheel in paradise park has 2 small seats and 23 large seats. Each small seat can hold 14 people and large seat can hold 54 people. How many people can ride the Ferris wheel on small seats?
+Quantities needed: 2 small seats and 14 people per small seat. The 23 large seats and 54 people per large seat are not asked about.
+Calculation: 2 * 14 = 28
+Answer: 28
+
+Problem: Carol was sending out birthday invitations to her friends. Each package of invitations she bought had 14 invitations in it and she bought 6 packs. Then she bought 11 extra invitations. How many friends can she invite?
+Quantities needed: 14 invitations per pack, 6 packs, and 11 extra invitations.
+Calculation: 14 * 6 + 11 = 84 + 11 = 95
+Answer: 95
+
+Problem: {problem}

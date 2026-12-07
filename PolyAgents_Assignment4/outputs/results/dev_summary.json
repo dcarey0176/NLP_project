@@ -1,0 +1,266 @@
+{
+ "split": "dev",
+ "conditions": [
+  "B0",
+  "B1",
+  "T1"
+ ],
+ "n_common": 101,
+ "summary": {
+  "B0": {
+   "n": 101,
+   "n_groups": 12,
+   "correct": 99,
+   "acc": 0.9802,
+   "acc_ci95": [
+    0.9385,
+    1.0
+   ],
+   "acc_distractor": {
+    "acc": 0.9487,
+    "n": 39
+   },
+   "acc_no_distractor": {
+    "acc": 1.0,
+    "n": 62
+   },
+   "acc_one_op": {
+    "acc": 0.974,
+    "n": 77
+   },
+   "acc_two_ops": {
+    "acc": 1.0,
+    "n": 24
+   },
+   "n_call_failed": 0,
+   "n_parse_or_exec_failed": 0,
+   "n_truncated_calls": 0,
+   "calls_per_problem": 1,
+   "tokens_in_per_problem": 333.1,
+   "tokens_out_per_problem": 57.9,
+   "cost_per_problem": 5746.4,
+   "latency_median_s": 18.37,
+   "latency_mean_s": 23.0,
+   "latency_p90_s": 36.53,
+   "model_load_s_total": 43.9
+  },
+  "B1": {
+   "n": 101,
+   "n_groups": 12,
+   "correct": 95,
+   "acc": 0.9406,
+   "acc_ci95": [
+    0.8994,
+    1.0
+   ],
+   "acc_distractor": {
+    "acc": 0.8462,
+    "n": 39
+   },
+   "acc_no_distractor": {
+    "acc": 1.0,
+    "n": 62
+   },
+   "acc_one_op": {
+    "acc": 0.9221,
+    "n": 77
+   },
+   "acc_two_ops": {
+    "acc": 1.0,
+    "n": 24
+   },
+   "n_call_failed": 0,
+   "n_parse_or_exec_failed": 0,
+   "n_truncated_calls": 0,
+   "calls_per_problem": 1,
+   "tokens_in_per_problem": 337.1,
+   "tokens_out_per_problem": 40.9,
+   "cost_per_problem": 5555.4,
+   "latency_median_s": 14.71,
+   "latency_mean_s": 15.5,
+   "latency_p90_s": 19.97,
+   "model_load_s_total": 1.5
+  },
+  "T1": {
+   "n": 101,
+   "n_groups": 12,
+   "correct": 87,
+   "acc": 0.8614,
+   "acc_ci95": [
+    0.7778,
+    0.9224
+   ],
+   "acc_distractor": {
+    "acc": 0.8718,
+    "n": 39
+   },
+   "acc_no_distractor": {
+    "acc": 0.8548,
+    "n": 62
+   },
+   "acc_one_op": {
+    "acc": 0.8961,
+    "n": 77
+   },
+   "acc_two_ops": {
+    "acc": 0.75,
+    "n": 24
+   },
+   "n_call_failed": 0,
+   "n_parse_or_exec_failed": 3,
+   "n_truncated_calls": 1,
+   "calls_per_problem": 3.248,
+   "tokens_in_per_problem": 1846.3,
+   "tokens_out_per_problem": 217.6,
+   "cost_per_problem": 6178.5,
+   "latency_median_s": 21.73,
+   "latency_mean_s": 22.66,
+   "latency_p90_s": 27.79,
+   "model_load_s_total": 4.3
+  }
+ },
+ "paired": {
+  "T1-B0": {
+   "diff": -0.1188,
+   "diff_ci95": [
+    -0.209,
+    -0.0417
+   ],
+   "second_only_correct": 2,
+   "first_only_correct": 14,
+   "mcnemar_p": 0.0042
+  },
+  "T1-B0_distractor": {
+   "diff": -0.0769,
+   "diff_ci95": [
+    -0.2609,
+    0.2
+   ],
+   "second_only_correct": 2,
+   "first_only_correct": 5,
+   "mcnemar_p": 0.4531
+  },
+  "T1-B0_no_distractor": {
+   "diff": -0.1452,
+   "diff_ci95": [
+    -0.2167,
+    -0.0741
+   ],
+   "second_only_correct": 0,
+   "first_only_correct": 9,
+   "mcnemar_p": 0.0039
+  },
+  "T1-B1": {
+   "diff": -0.0792,
+   "diff_ci95": [
+    -0.2,
+    0.0095
+   ],
+   "second_only_correct": 5,
+   "first_only_correct": 13,
+   "mcnemar_p": 0.0963
+  },
+  "T1-B1_distractor": {
+   "diff": 0.0256,
+   "diff_ci95": [
+    -0.2174,
+    0.2364
+   ],
+   "second_only_correct": 5,
+   "first_only_correct": 4,
+   "mcnemar_p": 1.0
+  },
+  "T1-B1_no_distractor": {
+   "diff": -0.1452,
+   "diff_ci95": [
+    -0.2167,
+    -0.0741
+   ],
+   "second_only_correct": 0,
+   "first_only_correct": 9,
+   "mcnemar_p": 0.0039
+  },
+  "B1-B0": {
+   "diff": -0.0396,
+   "diff_ci95": [
+    -0.0886,
+    0.0317
+   ],
+   "second_only_correct": 1,
+   "first_only_correct": 5,
+   "mcnemar_p": 0.2188
+  },
+  "B1-B0_distractor": {
+   "diff": -0.1026,
+   "diff_ci95": [
+    -0.2,
+    0.1304
+   ],
+   "second_only_correct": 1,
+   "first_only_correct": 5,
+   "mcnemar_p": 0.2188
+  },
+  "B1-B0_no_distractor": {
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "second_only_correct": 0,
+   "first_only_correct": 0,
+   "mcnemar_p": 1.0
+  }
+ },
+ "t1_breakdown": {
+  "attempts_used_1": 95,
+  "attempts_used_2": 3,
+  "attempts_used_4": 3,
+  "outcome_exec_error": 5,
+  "outcome_ok": 98,
+  "outcome_validator_mismatch": 10,
+  "status_fail": 3,
+  "status_ok": 98,
+  "distractor_retention": {
+   "items": 39,
+   "kept_an_unused_number": 22,
+   "rate": 0.5641
+  }
+ },
+ "rmax_selection": {
+  "curve": [
+   {
+    "r_max": 0,
+    "correct": 84,
+    "acc": 0.8317,
+    "cost_per_problem": 5695.5
+   },
+   {
+    "r_max": 1,
+    "correct": 87,
+    "acc": 0.8614,
+    "cost_per_problem": 5940.8
+   },
+   {
+    "r_max": 2,
+    "correct": 87,
+    "acc": 0.8614,
+    "cost_per_problem": 6059.7
+   },
+   {
+    "r_max": 3,
+    "correct": 87,
+    "acc": 0.8614,
+    "cost_per_problem": 6178.5
+   }
+  ],
+  "chosen_r_max": 1,
+  "rule": "smallest R_max after which no larger value adds >= 3 correct dev problems"
+ },
+ "b1_distractor_retention": {
+  "items": 39,
+  "used_an_unused_number": 13,
+  "rate": 0.3333
+ },
+ "cost_ratio_T1_over_B1": 1.112,
+ "cost_ratio_T1_over_B0": 1.075
+}

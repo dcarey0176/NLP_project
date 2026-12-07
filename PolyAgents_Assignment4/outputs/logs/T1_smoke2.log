@@ -1,0 +1,9 @@
+== chal-30 gold=2.0 pred=0.75 status=ok calls=3 cost=4907 secs=21
+   quantities: [('candy_bar_cost', 4.0), ('dan_money', 3.0)]
+   attempt 0 ok kept=['candy_bar_cost', 'dan_money'] | candy_bar_cost = 4 ; dan_money = 3 ; answer = dan_money / candy_bar_cost | 
+== chal-65 gold=139.0 pred=139.0 status=ok calls=3 cost=5215 secs=19
+   quantities: [('cakes', 149.0), ('pastries', 91.0), ('cakes_sold', 10.0), ('pastries_sold', 90.0)]
+   attempt 0 ok kept=['cakes', 'cakes_sold'] | cakes = 149 ; cakes_sold = 10 ; answer = cakes - cakes_sold | 
+== chal-21 gold=186.0 pred=186.0 status=ok calls=3 cost=5345 secs=22
+   quantities: [('cakes_made', 121.0), ('cakes_sold', 105.0), ('cakes_bought', 170.0)]
+   attempt 0 ok kept=['cakes_made', 'cakes_sold', 'cakes_bought'] | cakes_made = 121 ; cakes_sold = 105 ; cakes_bought = 170 ; answer = cakes_made - cakes_sold + cakes_bought | 

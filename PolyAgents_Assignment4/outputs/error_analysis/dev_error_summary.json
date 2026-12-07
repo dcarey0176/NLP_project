@@ -1,0 +1,52 @@
+{
+ "B0": {
+  "errors": 2,
+  "by_label": {
+   "reasoning_or_reference": 1,
+   "arithmetic_slip": 1
+  },
+  "by_label_distractor": {
+   "reasoning_or_reference": 1,
+   "arithmetic_slip": 1
+  }
+ },
+ "B1": {
+  "errors": 6,
+  "by_label": {
+   "used_extra_number": 4,
+   "missing_or_changed_number": 2
+  },
+  "by_label_distractor": {
+   "used_extra_number": 4,
+   "missing_or_changed_number": 2
+  }
+ },
+ "T1": {
+  "errors": 14,
+  "by_label": {
+   "logic_wrong_program": 7,
+   "filter_dropped_needed": 3,
+   "filter_kept_extra": 2,
+   "logic_no_answer_variable": 1,
+   "logic_validator_reject": 1
+  },
+  "by_label_distractor": {
+   "filter_kept_extra": 2,
+   "filter_dropped_needed": 2,
+   "logic_validator_reject": 1
+  }
+ },
+ "validator_counterfactual": {
+  "rejected_programs": 10,
+  "would_be_correct": 6,
+  "problems_lost": [
+   "chal-633"
+  ],
+  "n_problems_lost": 1
+ },
+ "T1_vs_B1_disagreements": {
+  "B1": 13,
+  "T1": 5
+ },
+ "wrong_in_all_three": []
+}

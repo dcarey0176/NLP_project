@@ -1,0 +1,21 @@
+Write a short Python program that solves the arithmetic word problem. Some numbers in the problem may be irrelevant to the question.
+Rules: use only numbers, variables and arithmetic (+, -, *, /, //, %, **, round, abs, min, max). No imports, no input(), no print().
+Store the final result in a variable named answer. Reply with only the code in one ```python block.
+
+Problem: The Ferris wheel in paradise park has 2 small seats and 23 large seats. Each small seat can hold 14 people and large seat can hold 54 people. How many people can ride the Ferris wheel on small seats?
+```python
+small_seats = 2
+people_per_small_seat = 14
+# the large seats are not asked about
+answer = small_seats * people_per_small_seat
+```
+
+Problem: Carol was sending out birthday invitations to her friends. Each package of invitations she bought had 14 invitations in it and she bought 6 packs. Then she bought 11 extra invitations. How many friends can she invite?
+```python
+invitations_per_pack = 14
+packs_bought = 6
+extra_invitations = 11
+answer = invitations_per_pack * packs_bought + extra_invitations
+```
+
+Problem: {problem}
