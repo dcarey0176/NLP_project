@@ -1,8 +1,5 @@
 # PolyAgents — Assignment 3 checkpoint code
 
-Team PolyAgents (Sirish Gurung, Dennis Carey, Matthew Russo, Justin Comellas), Florida Polytechnic University.
-This is `PolyAgents_Assignment3.zip`; the methodology report is submitted separately as `PolyAgents_Assignment3.pdf`.
-
 Heterogeneous multi-agent workflows vs. monolithic LLMs on SVAMP. This ZIP contains the **minimum working
 implementation**: data preparation, a group-level dev/test split, a single-model baseline runner, a shared
 answer parser/scorer, an evaluator test, and saved outputs from a checkpoint run on the development split.
