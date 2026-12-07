@@ -42,6 +42,9 @@ def main():
           "Mismatch: the program uses numbers that are not kept quantities: 3")
     check("validator missing kept", validate("a = 5\nanswer = a", kept),
           "Mismatch: the program does not use kept quantities: b")
+    # corrected during development: the constants 0 and 1 are allowed, and conditional expressions run
+    check("validator allows 0 and 1", validate("a = 5\nb = 4\nanswer = (a + b) * 1 - 0", kept), None)
+    check("conditional expression", run_code("a = 5\nb = 4\nanswer = a - b if a > b else b - a")["value"], 1.0)
     # JSON parsing of agent outputs
     q = parse_quantities('{"quantities": [{"name": "Small Seats", "value": "2"}, {"name": "x", "value": 14}, '
                          '{"name": "x", "value": 23}, {"name": "bad", "value": "two"}]}')

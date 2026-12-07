@@ -50,6 +50,27 @@ bullets(s, ["LLMs copy irrelevant numbers into solutions (Shi et al., ICML 2023)
   "Program-aided reasoning removes arithmetic slips (PAL, ICML 2023)",
   "Small models do better with fixed roles than with debate (SLM-MUX)"], { x: 6.2, y: 1.8, w: 3.3, h: 3.2, fontSize: 14 });
 
+// 2b Data and one example (saved test outputs, chal-101)
+s = pres.addSlide({ masterName: "CONTENT" });
+s.addText("Data: one word problem in, one number out", { placeholder: "title" });
+card(s, 0.5, 1.2, 4.9, 3.95);
+txt(s, "Test problem chal-101 (saved outputs)", { x: 0.7, y: 1.32, w: 4.5, h: 0.35, bold: true, fontSize: 15, color: NAVY });
+txt(s, [
+  { text: "Input: ", options: { bold: true } },
+  { text: "\"Allan brought 3 balloons and Jake brought 5 balloons to the park. Allan then bought 2 more balloons at the park. How many balloons did Allan and Jake have in the park?\"", options: { breakLine: true } },
+  { text: "Reference (from SVAMP): ", options: { bold: true } },
+  { text: "(3 + 5) + 2 = 10; every number is used, so no distractor", options: { breakLine: true } },
+  { text: "B0: ", options: { bold: true, color: B0 } }, { text: "\"3 + 2 + 5 = 10  Answer: 10\"", options: { breakLine: true } },
+  { text: "B1: ", options: { bold: true, color: B1 } }, { text: "program sets answer = total_balloons, runs to 10", options: { breakLine: true } },
+  { text: "T1: ", options: { bold: true, color: T1 } }, { text: "extracts 3, 5, 2; Filter keeps all three; Logic writes 3 + 5 + 2 = 10" }],
+  { x: 0.7, y: 1.75, w: 4.5, h: 3.3, fontSize: 13, paraSpaceAfter: 6 });
+txt(s, "Data and labels", { x: 5.75, y: 1.2, w: 3.8, h: 0.4, bold: true, fontSize: 16, color: NAVY });
+bullets(s, ["SVAMP (Patel et al., NAACL 2021): 1,000 English one- and two-step problems, MIT licence, authors' repo commit 78e7276",
+  "Reference answers and equations come from the SVAMP authors; we did not re-label them",
+  "Distractor flag is our heuristic: a number in the text that the reference equation does not use (405 of 897 test problems); not human-validated",
+  "Split by 105 variation groups (103 dev / 897 test), so variants of one problem never cross the split"],
+  { x: 5.75, y: 1.65, w: 3.8, h: 3.5, fontSize: 13 });
+
 // 3 Systems
 s = pres.addSlide({ masterName: "CONTENT" });
 s.addText("Three systems, same inputs, same scorer", { placeholder: "title" });
@@ -113,7 +134,7 @@ s.addChart(pres.charts.BAR, [
   { name: "B1", labels: ["All", "Distractor", "No distractor", "1 op", "2 ops"], values: [94.7, 92.8, 96.1, 95.0, 93.4] },
   { name: "T1", labels: ["All", "Distractor", "No distractor", "1 op", "2 ops"], values: [71.4, 70.6, 72.0, 76.9, 53.8] },
 ], Object.assign(chartBase(), { x: 3.4, y: 1.1, w: 6.2, h: 4.0, barDir: "col", barGapWidthPct: 60, chartColors: [B0, B1, T1],
-  valAxisMinVal: 0, valAxisMaxVal: 100, showLegend: true, legendPos: "t", showTitle: true, title: "Test accuracy (%) by subset",
+  valAxisMinVal: 0, valAxisMaxVal: 100, showLegend: true, legendPos: "t", showTitle: true, title: "Test accuracy (%) by subset, 897 problems (higher is better)",
   titleFontFace: "+mn-lt", titleFontSize: 13, titleColor: INK }));
 
 // 7 Paired
@@ -197,12 +218,23 @@ bullets(s, ["Only T1's prompts were revised on dev (12 groups): its 15-point dro
   "SVAMP is public since 2021; some references are ill-posed"], { x: 5.4, y: 1.65, w: 4.1, h: 3.4, fontSize: 14 });
 
 // 13 Conclusion
-s = pres.addSlide({ masterName: "DARK" });
-s.addText("Takeaways", { placeholder: "title" });
-bullets(s, ["At matched cost, the small team is 23 points worse than one 14B model, with or without distractors",
-  "The weak point is the explicit relevance decision made by a 3B Filter",
-  "Consistency checks and rollback that defer to that Filter turn its errors into failures",
-  "Code, frozen config, every call and trace, and tests: PolyAgents_Assignment4_Project.zip"],
-  { x: 0.6, y: 3.0, w: 8.8, h: 2.2, fontSize: 18, color: WHITE });
+s = pres.addSlide({ masterName: "CONTENT" });
+s.addText("Conclusions", { placeholder: "title" });
+[["We can conclude", T1, ["At matched cost (1.12x), the 3B team is 23 points below one 14B model on SVAMP (95% CI 18 to 28)",
+    "The gap is the same with and without distractors",
+    "Two-thirds of team errors start at the Filter, and the checks reinforce them"]],
+  ["We cannot conclude", RED, ["Whether model diversity helps (same-family team not run)",
+    "Whether results hold on human-labelled distractors, harder problems or other models",
+    "Which single component causes the gap (complete-system comparison)"]],
+  ["Next step", NAVY, ["Run the same-family team with the frozen settings",
+    "Make the Filter advisory, so the Logic agent can use any number",
+    "Finish the 200-problem distractor annotation"]]].forEach(([h, col, items], i) => {
+  const x = 0.5 + i * 3.08;
+  card(s, x, 1.2, 2.85, 3.55);
+  s.addShape(pres.shapes.RECTANGLE, { x, y: 1.2, w: 2.85, h: 0.08, fill: { color: col }, line: { color: col } });
+  txt(s, h, { x: x + 0.2, y: 1.4, w: 2.45, h: 0.4, bold: true, fontSize: 16, color: NAVY });
+  bullets(s, items, { x: x + 0.2, y: 1.85, w: 2.5, h: 2.85, fontSize: 13 });
+});
+txt(s, "Code, frozen config, every call and trace, and tests: PolyAgents_Assignment4_Project.zip", { x: 0.5, y: 4.85, w: 8.6, h: 0.35, fontSize: 12, color: MUTED });
 
 pres.writeFile({ fileName: "PolyAgents_Assignment4_Slides.pptx" }).then(f => console.log("wrote", f));

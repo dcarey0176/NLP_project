@@ -1,8 +1,9 @@
 # Response to Assignment 3 feedback
 
 Team PolyAgents. Each row summarizes one instructor comment, what we changed, where it is documented, and its
-status. "Paper" means `PolyAgents_Assignment4_Report.pdf`; paths are relative to this folder. The paper has a short
-version of this table (Table XIII).
+status. "Paper" means `report/PolyAgents_Assignment4_Report.pdf`; paths are relative to this folder. The
+methodological changes are integrated into the relevant sections of the paper; this table is the administrative
+record.
 
 | # | Feedback | Change and location | Status |
 |---|---|---|---|
@@ -16,7 +17,17 @@ version of this table (Table XIII).
 | 8 | Required contribution content extended beyond the page limit. | The A4 paper is within 8–15 pages excluding references, with the contributions table (Table XIV) inside the page count. | Done. |
 | 9 | Clarify the N/A contribution entry with the instructor separately. | Handled by the team outside the paper. | Open. |
 
-**Note on row 6.** The A3 plan had two members double-label 200 test problems (100 heuristic-positive, 100
-heuristic-negative, seed 42) and report Cohen's kappa and the heuristic's precision and recall. The sample and
-guideline are in `annotations/`, but both label files are unfilled, so the paper states that only the heuristic flag
-was used and that it is unvalidated.
+## Unresolved items and their effect on the conclusions
+
+**Row 6: distractor annotation not completed.** The A3 plan had two members double-label 200 test problems (100
+heuristic-positive, 100 heuristic-negative, seed 42) and report Cohen's kappa and the heuristic's precision and
+recall. The sample and guideline are in `annotations/`, but both label files are unfilled. Effect: the main result
+(T1 is 23.3 points below B1 on all 897 problems) does not depend on distractor labels and is unaffected. The
+secondary result (no T1 advantage on distractor problems) holds only for the heuristic flag; the paper states that
+the flag is unvalidated (Sec. III and VIII).
+
+**Row 2: same-family team (T2) not run.** Effect: the paper reports a complete-system comparison only and makes no
+claim that model diversity helps or hurts (Sec. VIII-A).
+
+**Row 9: N/A contribution entry.** An administrative matter between the team and the instructor; it does not affect
+any result or conclusion.
